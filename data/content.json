@@ -2,7 +2,7 @@
   "hero": {
     "name": "Yiyang Fan",
     "description": "Focused on multimodal research, model understanding, and clean product implementation.",
-    "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43d?auto=format&fit=crop&w=900&q=80"
+    "avatarUrl": "/pic.png"
   },
   "education": [
     {
@@ -16,77 +16,7 @@
   ],
   "recentPapers": [
     {
-      "title": "ATTENTION RESIDUALS",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Chameleon- Mixed-Modal Early-Fusion Foundation Models",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "DeepSeek-V3 Technical Report",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "DistilBERT, a distilled version of BERT- smaller, faster, cheaper and lighter",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Distilling the Knowledge in a Neural Network",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "DocScanner",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Document Dewarping with Control Points",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "flash attention",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "flash attention1",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "ForCenNet- Foreground-Centric Network for Document Image Rectification",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
       "title": "Generating Long Sequences with Sparse Transformers",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "GLU",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "GQA",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "layernorm",
       "date": "2026-03-29",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
@@ -96,118 +26,188 @@
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
+      "title": "ATTENTION RESIDUALS",
+      "date": "2026-03-19",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Chameleon- Mixed-Modal Early-Fusion Foundation Models",
+      "date": "2026-03-19",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
       "title": "Math-Vision- RL for Multimodal Math Reasoning and PRM Integration",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Mixtral of Experts",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "mixture arc",
-      "date": "2026-03-29",
+      "date": "2026-03-19",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "MM1- Methods, Analysis & Insights from Multimodal LLM Pre-training",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "paged_attention",
-      "date": "2026-03-29",
+      "date": "2026-03-19",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "Patch n' Pack- NaViT, a Native Vit for Heterogeneous Images",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Personalized Group Relative Policy Optimization for Heterogenous Preference Alignment",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "phase splitting",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Pretraining Large Language Models with NVFP4",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents",
-      "date": "2026-03-29",
+      "date": "2026-03-19",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "RLHF-V- Towards Trustworthy MLLMs via Behavior Alignment from Fine-grained Corrections",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "rope",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "S-LORA- SERVING THOUSANDS OF CONCURRENT LORA ADAPTERS",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "SARATHI- Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Sigmoid Loss for Language Image Pre-Training",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "speculative decoding",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "Switch Transformers- Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
-      "date": "2026-03-29",
-      "note": "(Imported from PDF repo. Add your notes in /admin)"
-    },
-    {
-      "title": "think with frame",
-      "date": "2026-03-29",
+      "date": "2026-03-19",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "ToMe- Token Merging for Efficient Vision Transformers",
-      "date": "2026-03-29",
+      "date": "2026-03-19",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "DeepSeek-V3 Technical Report",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "DistilBERT, a distilled version of BERT- smaller, faster, cheaper and lighter",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Distilling the Knowledge in a Neural Network",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "DocScanner",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Document Dewarping with Control Points",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "flash attention1",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "ForCenNet- Foreground-Centric Network for Document Image Rectification",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "GQA",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Mixtral of Experts",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "mixture arc",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Personalized Group Relative Policy Optimization for Heterogenous Preference Alignment",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "phase splitting",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Pretraining Large Language Models with NVFP4",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Reducing Belief Deviation in Reinforcement Learning for Active Reasoning of LLM Agents",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "S-LORA- SERVING THOUSANDS OF CONCURRENT LORA ADAPTERS",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "SARATHI- Efficient LLM Inference by Piggybacking Decodes with Chunked Prefills",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Sigmoid Loss for Language Image Pre-Training",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "speculative decoding",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "Switch Transformers- Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "think with frame",
+      "date": "2026-03-13",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "Transformers are RNNs- Fast Autoregressive Transformers with Linear Attention",
-      "date": "2026-03-29",
+      "date": "2026-03-13",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "unify vector glyph",
-      "date": "2026-03-29",
+      "date": "2026-03-13",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "vllm omni",
-      "date": "2026-03-29",
+      "date": "2026-03-13",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     },
     {
       "title": "Yu_DocReal_Robust_Document_Dewarping_of_Real-Life_Images_via_Attention-Enhanced_Control_WACV_2024_paper",
-      "date": "2026-03-29",
+      "date": "2026-03-13",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "flash attention",
+      "date": "2026-02-25",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "GLU",
+      "date": "2026-02-25",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "layernorm",
+      "date": "2026-02-25",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "paged_attention",
+      "date": "2026-02-25",
+      "note": "(Imported from PDF repo. Add your notes in /admin)"
+    },
+    {
+      "title": "rope",
+      "date": "2026-02-25",
       "note": "(Imported from PDF repo. Add your notes in /admin)"
     }
   ],
@@ -217,20 +217,16 @@
       "description": "参与 keye 1.6 多模态基础模型的预训练与对齐（SFT/GRPO），包括 AutoThink/CoT 数据设计、奖励函数设计与多阶段训练流程，以提升多模态推理能力与生成质量。"
     },
     {
-      "title": "Keye 1.5VL AutoThink (Ongoing)",
+      "title": "Keye 1.5VL AutoThink ",
       "description": "为 Keye 1.5VL-8B 研发并集成 AutoThink 推理策略，结合 SFT + GRPO（think 模式选择正确性 + 答案正确性）进行对齐，并通过 token 预算项进一步降低推理 token 开销，提升 DynaMath/MathVista 等推理基准表现。"
     },
     {
-      "title": "OCR-Enhanced Vision-Language Model (Ongoing)",
+      "title": "OCR-Enhanced Vision-Language Model ",
       "description": "构建 OCR 友好的多模态模型：将 CTC-based visual serializer 融入 ViT 编码器以增强 OCR 保真度并降低幻觉；设计三阶段训练（CTC 预训练→解码器回灌→CoT grounding），并构建大规模 OCR 数据集与 3K 视频评测基准，取得显著提升。"
     },
     {
       "title": "Q&A System with Vue + RAG",
       "description": "基于 Vue + RAG 架构搭建面向公开使用的问答系统：负责前端与语义处理模块，使用 Transformer 检索与轻量级 LLM 推理流水线，并通过多源数据爬取与预处理构建高质量 QA 语料；获得上海图书馆开放数据竞赛 Merit Award & Popularity Award。"
-    },
-    {
-      "title": "GPT-2 Reproduction & Optimization",
-      "description": "使用 PyTorch 从零复现 GPT-2（117M），实现核心 Transformer 组件并在受限硬件下完成训练；结合 gradient checkpointing 与混合精度将显存占用降低约 35%，吞吐提升约 1.4×，并通过 loss 收敛与 tokenizer 测试验证一致性。"
     }
   ],
   "contact": {
@@ -238,29 +234,15 @@
   },
   "musings": [
     {
-      "date": "2026-03-27",
-      "text": "今天突然觉得写代码和写论文有点像——都需要先想清楚结构，再填内容，改起来才不会一团乱麻。"
-    },
-    {
-      "date": "2026-03-25",
-      "text": "跑实验的时候看了一眼窗外，阳光很好，然后又低头继续盯着 loss 曲线了。"
+      "date": "2026-03-29",
+      "text": "claude code真好用，好焦虑 ucla怎么还不来"
     }
   ],
   "workLogs": [
     {
-      "date": "2026-03-27",
-      "title": "调研多模态对齐方案",
-      "content": "对比了 LLaVA 和 BLIP-2 两种视觉接入方式，整理了各自的优劣，考虑在新实验中采用 Q-Former 变体。"
-    },
-    {
-      "date": "2026-03-25",
-      "title": "数据预处理 pipeline 优化",
-      "content": "把图文对的过滤逻辑重写了一遍，去掉冗余的 resize 步骤，整体速度提升了约 30%。"
-    },
-    {
-      "date": "2026-03-22",
-      "title": "阅读 CLIP 原论文",
-      "content": "重点关注了对比学习目标函数的设计和温度参数的影响，做了详细批注。"
+      "date": "2026-03-29",
+      "title": "累",
+      "content": "好想死 ucla怎么还不来"
     }
   ]
 }

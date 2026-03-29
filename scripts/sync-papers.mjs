@@ -18,13 +18,16 @@ function sh(cmd, opts = {}) {
 function ensurePaperRepo() {
   fs.mkdirSync(CACHE_DIR, { recursive: true });
 
+  // Need enough history to get per-file last commit date
+  const DEPTH = Number(process.env.PAPER_CLONE_DEPTH ?? "500");
+
   if (!fs.existsSync(PAPER_DIR)) {
-    sh(`git clone --depth 1 --branch ${PAPER_REPO_REF} ${PAPER_REPO_URL} ${PAPER_DIR}`);
+    sh(`git clone --depth ${DEPTH} --branch ${PAPER_REPO_REF} ${PAPER_REPO_URL} ${PAPER_DIR}`);
     return;
   }
 
   // Update existing clone
-  sh(`git -C ${PAPER_DIR} fetch --depth 1 origin ${PAPER_REPO_REF}`);
+  sh(`git -C ${PAPER_DIR} fetch --depth ${DEPTH} origin ${PAPER_REPO_REF}`);
   sh(`git -C ${PAPER_DIR} checkout -f ${PAPER_REPO_REF}`);
   sh(`git -C ${PAPER_DIR} reset --hard origin/${PAPER_REPO_REF}`);
 }
