@@ -1,0 +1,77 @@
+{
+  "hero": {
+    "name": "Yiyang Fan",
+    "description": "Focused on multimodal research, model understanding, and clean product implementation.",
+    "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43d?auto=format&fit=crop&w=900&q=80"
+  },
+  "education": [
+    { "period": "2022 - 2026", "name": "复旦大学" },
+    { "period": "2025.9 - 至今", "name": "快手多模态大模型-基础模型组（keye）" }
+  ],
+  "recentPapers": [
+    {
+      "title": "LLaVA: Large Language and Vision Assistant",
+      "note": "重点看了视觉指令微调的数据构造方式，以及它如何把视觉特征稳定接入语言模型。",
+      "date": "2026-03-20"
+    },
+    {
+      "title": "CLIP: Learning Transferable Visual Models From Natural Language Supervision",
+      "note": "重新梳理了对比学习目标的核心直觉，特别是大规模图文配对数据带来的泛化能力。",
+      "date": "2026-03-22"
+    },
+    {
+      "title": "BLIP-2: Bootstrapping Language-Image Pre-training",
+      "note": "对 Querying Transformer 的接口设计很感兴趣，它在冻结视觉编码器和 LLM 时很有参考价值。",
+      "date": "2026-03-24"
+    },
+    {
+      "title": "Attention Is All You Need",
+      "note": "回头复习了注意力结构本身，帮助我更清楚地看多模态模型里的 cross-attention 设计。",
+      "date": "2026-03-27"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Multimodal Evaluation Dashboard",
+      "description": "一个用于整理实验结果、对比指标和跟踪模型版本的内部可视化面板。"
+    },
+    {
+      "title": "Paper Notes Archive",
+      "description": "一个把论文标题、笔记和阅读时间统一归档的轻量级知识库页面。"
+    },
+    {
+      "title": "Training Data Inspection Tool",
+      "description": "用于快速抽样查看图文数据质量、标注一致性和异常样本的小工具。"
+    }
+  ],
+  "contact": {
+    "email": "18615302908@163.com"
+  },
+  "musings": [
+    {
+      "date": "2026-03-27",
+      "text": "今天突然觉得写代码和写论文有点像——都需要先想清楚结构，再填内容，改起来才不会一团乱麻。"
+    },
+    {
+      "date": "2026-03-25",
+      "text": "跑实验的时候看了一眼窗外，阳光很好，然后又低头继续盯着 loss 曲线了。"
+    }
+  ],
+  "workLogs": [
+    {
+      "date": "2026-03-27",
+      "title": "调研多模态对齐方案",
+      "content": "对比了 LLaVA 和 BLIP-2 两种视觉接入方式，整理了各自的优劣，考虑在新实验中采用 Q-Former 变体。"
+    },
+    {
+      "date": "2026-03-25",
+      "title": "数据预处理 pipeline 优化",
+      "content": "把图文对的过滤逻辑重写了一遍，去掉冗余的 resize 步骤，整体速度提升了约 30%。"
+    },
+    {
+      "date": "2026-03-22",
+      "title": "阅读 CLIP 原论文",
+      "content": "重点关注了对比学习目标函数的设计和温度参数的影响，做了详细批注。"
+    }
+  ]
+}
