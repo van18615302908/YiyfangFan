@@ -213,16 +213,24 @@
   ],
   "projects": [
     {
-      "title": "Multimodal Evaluation Dashboard",
-      "description": "一个用于整理实验结果、对比指标和跟踪模型版本的内部可视化面板。"
+      "title": "Keye 1.6 Pretraining & RL (Ongoing)",
+      "description": "参与 keye 1.6 多模态基础模型的预训练与对齐（SFT/GRPO），包括 AutoThink/CoT 数据设计、奖励函数设计与多阶段训练流程，以提升多模态推理能力与生成质量。"
     },
     {
-      "title": "Paper Notes Archive",
-      "description": "一个把论文标题、笔记和阅读时间统一归档的轻量级知识库页面。"
+      "title": "Keye 1.5VL AutoThink (Ongoing)",
+      "description": "为 Keye 1.5VL-8B 研发并集成 AutoThink 推理策略，结合 SFT + GRPO（think 模式选择正确性 + 答案正确性）进行对齐，并通过 token 预算项进一步降低推理 token 开销，提升 DynaMath/MathVista 等推理基准表现。"
     },
     {
-      "title": "Training Data Inspection Tool",
-      "description": "用于快速抽样查看图文数据质量、标注一致性和异常样本的小工具。"
+      "title": "OCR-Enhanced Vision-Language Model (Ongoing)",
+      "description": "构建 OCR 友好的多模态模型：将 CTC-based visual serializer 融入 ViT 编码器以增强 OCR 保真度并降低幻觉；设计三阶段训练（CTC 预训练→解码器回灌→CoT grounding），并构建大规模 OCR 数据集与 3K 视频评测基准，取得显著提升。"
+    },
+    {
+      "title": "Q&A System with Vue + RAG",
+      "description": "基于 Vue + RAG 架构搭建面向公开使用的问答系统：负责前端与语义处理模块，使用 Transformer 检索与轻量级 LLM 推理流水线，并通过多源数据爬取与预处理构建高质量 QA 语料；获得上海图书馆开放数据竞赛 Merit Award & Popularity Award。"
+    },
+    {
+      "title": "GPT-2 Reproduction & Optimization",
+      "description": "使用 PyTorch 从零复现 GPT-2（117M），实现核心 Transformer 组件并在受限硬件下完成训练；结合 gradient checkpointing 与混合精度将显存占用降低约 35%，吞吐提升约 1.4×，并通过 loss 收敛与 tokenizer 测试验证一致性。"
     }
   ],
   "contact": {
